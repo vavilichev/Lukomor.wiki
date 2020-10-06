@@ -11,9 +11,11 @@ public static void Run() {
 ```
 
 ### Properties
-[state](https://github.com/vavilichev/UnityCodeArchitecture/wiki/State)
-isInitialized
-sceneManager
+| Property name  | Description |
+| ------------- | ------------- |
+| [state](https://github.com/vavilichev/UnityCodeArchitecture/wiki/State)  | shows the status of game initializing process  |
+| isInitialized  | shows is the game initialized  |
+| sceneManager  | scene manager controlling the game scenes  |
 
 ### Events
 [Game.OnGameInitializedEvent](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Game.OnGameInitializedEvent)
