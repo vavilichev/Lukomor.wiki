@@ -16,3 +16,5 @@ public override Dictionary<Type, IRepository> CreateAllRepositories() {
     return createdRepositories;
 }
 ```
+
+Marks: [ISceneConfig](https://github.com/vavilichev/UnityCodeArchitecture/wiki/ISceneConfig.cs), [IRepository](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.cs), **SceneConfigBase**
