@@ -12,10 +12,10 @@ public RepositoriesBase(IScebeConfig sceneConfig)
 | OnRepositoriesBaseStatusChangedEvent(string statusText) | This method can used for debugging. Called before each repository starts initializing and after that |
 
 ### Methods
-RepositoriesBase.CreateAllRepositories()
-RepositoriesBase.InitializeAllRepositories()
-RepositoriesBase.StartAllRepositories()
-RepositoriesBase.SaveAllRepositories()
-RepositoriesBase.SaveAllRepositoriesAsync()
-RepositoriesBase.GetRepository<T>()
+RepositoriesBase.CreateAllRepositories()<br>
+RepositoriesBase.InitializeAllRepositories()<br>
+RepositoriesBase.StartAllRepositories()<br>
+RepositoriesBase.SaveAllRepositories()<br>
+RepositoriesBase.SaveAllRepositoriesAsync()<br>
+RepositoriesBase.GetRepository<T>()<br>
 RepositoriesBase.GetRepositories<T>()
