@@ -1,0 +1,20 @@
+Repository handle and storages piece of data in the game. You can use repositories with separate features. For example: BankRepository - contains game currencyes state, InventoryRepository contains player inventory state.
+
+### Properties
+| Property Name | Description |
+| ------------- | ------------- |
+| isInitialized  | shows repository initializing status |
+| id  | is the key for saving data |
+
+### Methods
+IRepository.OnCreate()<br>
+IRepository.InitializeAsync()<br>
+IRepository.Start()<br>
+IRepository.Save()<br>
+IRepository.SaveAsync()<br>
+IRepository.GetRepoData()<br>
+IRepository.GetRepoDataDefault()<br>
+IRepository.UploadRepoData()<br>
+IRepository.GetStatusStartInitializing()<br>
+IRepository.GetStatusCompleteInitializing()<br>
+IRepository.GetStatusStart()
