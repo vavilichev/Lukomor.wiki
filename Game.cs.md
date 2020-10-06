@@ -18,7 +18,9 @@ public static void Run() {
 | [sceneManager](https://github.com/vavilichev/UnityCodeArchitecture/wiki/ISceneManager.cs)| scene manager controlling the game scenes  |
 
 ### Events
-[Game.OnGameInitializedEvent](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Game.OnGameInitializedEvent)
+| Event Name | Description |
+| ------------- | ------------- |
+| OnGameInitializedEvent | Static event that handled when game completely initialized. |
 
 ### Methods
 
