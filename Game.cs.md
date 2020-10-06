@@ -14,8 +14,8 @@ public static void Run() {
 | Property name  | Description |
 | ------------- | ------------- |
 | [state](https://github.com/vavilichev/UnityCodeArchitecture/wiki/State)  | shows the status of game initializing process  |
-| isInitialized  | shows is the game initialized  |
-| sceneManager  | scene manager controlling the game scenes  |
+| isInitialized | shows is the game initialized  |
+| [sceneManager](https://github.com/vavilichev/UnityCodeArchitecture/wiki/ISceneManager.cs)| scene manager controlling the game scenes  |
 
 ### Events
 [Game.OnGameInitializedEvent](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Game.OnGameInitializedEvent)
