@@ -7,7 +7,7 @@ Repository handle and storages piece of data in the game. You can use repositori
 | id  | is the key for saving data |
 
 ### Methods
-IRepository.OnCreate()<br>
+[IRepository.OnCreate()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.OnCreate())<br>
 IRepository.InitializeAsync()<br>
 IRepository.Start()<br>
 IRepository.Save()<br>
