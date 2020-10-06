@@ -3,8 +3,8 @@ Interface that describes scene. Contains all required data for working in curren
 ### Properties
 | Property Name  | Description |
 | ------------- | ------------- |
-| sceneConfig  | config class for this scene  |
-| repositoriesBase  | repositories base for this scene |
+| [sceneConfig](https://github.com/vavilichev/UnityCodeArchitecture/wiki/ISceneConfig.cs) | config class for this scene  |
+| [repositoriesBase](https://github.com/vavilichev/UnityCodeArchitecture/wiki/RepositoriesBase.cs) | repositories base for this scene |
 | interactorsBase| interactors base for this scene |
 | uiController| user interface controller for this scene |
 
