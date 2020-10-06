@@ -11,7 +11,7 @@ public static void Run() {
 ```
 
 ### Properties
-state
+[state](https://github.com/vavilichev/UnityCodeArchitecture/wiki/State)
 isInitialized
 sceneManager
 
