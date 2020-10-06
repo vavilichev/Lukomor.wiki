@@ -11,7 +11,7 @@ public static void Run() {
 ```
 
 ### Events
-
+[Game.OnGameInitializedEvent](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Game.OnGameInitializedEvent)
 
 ### Methods
 
