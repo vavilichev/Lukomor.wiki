@@ -10,6 +10,11 @@ public static void Run() {
 }
 ```
 
+### Properties
+state
+isInitialized
+sceneManager
+
 ### Events
 [Game.OnGameInitializedEvent](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Game.OnGameInitializedEvent)
 
