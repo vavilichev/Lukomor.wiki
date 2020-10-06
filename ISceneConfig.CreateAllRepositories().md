@@ -1,3 +1,7 @@
+## Dictionary <Type, IRepository> ISceneConfig.CreateAllRepositories()
+
+Returnes dictionary with created repositories.
+
 This abstract method creates dictionary of all of repositories defined in the realization class. When you create your own ISceneConfig realization, you must inherit from **SceneConfigBase** class. You can use simple methods for creating repositories. You must write something like this:
 
 ```
