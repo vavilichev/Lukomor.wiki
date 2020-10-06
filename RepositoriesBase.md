@@ -12,7 +12,7 @@ public RepositoriesBase(ISceneConfig sceneConfig)
 | OnRepositoriesBaseStatusChangedEvent(string statusText) | This method can used for debugging. Called before each repository starts initializing and after that |
 
 ### Methods
-RepositoriesBase.CreateAllRepositories()<br>
+[RepositoriesBase.CreateAllRepositories()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/RepositoriesBase.CreateAllRepositories())<br>
 RepositoriesBase.InitializeAllRepositories()<br>
 RepositoriesBase.StartAllRepositories()<br>
 RepositoriesBase.SaveAllRepositories()<br>
