@@ -1,1 +1,1 @@
-This method creates all repositorist with [ISceneConfig](https://github.com/vavilichev/UnityCodeArchitecture/wiki/ISceneConfig)'s help and write it to RepositoriesBase.repositoriesMap dictionary (private field).
+This method creates all repositorist with [ISceneConfig](https://github.com/vavilichev/UnityCodeArchitecture/wiki/ISceneConfig)'s help and write it to [RepositoriesBase](https://github.com/vavilichev/UnityCodeArchitecture/wiki/RepositoriesBase.cs).repositoriesMap dictionary (private field).
