@@ -3,7 +3,7 @@ Base of repositories. All clear.
 ### Constructors
 You create RepositoriesBase instance with [ISceneConfig](https://github.com/vavilichev/UnityCodeArchitecture/wiki/ISceneConfig) parameter. Because every scene can contain different list of repositories.
 ```
-public RepositoriesBase(IScebeConfig sceneConfig)
+public RepositoriesBase(ISceneConfig sceneConfig)
 ```
 
 ### Events
