@@ -6,6 +6,6 @@ Configuerable interface for every scene.
 | sceneName | string value presents scene name. Must be equal of SCENE_NAME.unity asset in the project |
 
 ### Methods
-ISceneConfig.CreateAllRepositories()<br>
+[ISceneConfig.CreateAllRepositories()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/ISceneConfig.CreateAllRepositories())<br>
 ISceneConfig.CreateAllInteractors()<br>
 ISceneConfig.CreateAllUIElements()
