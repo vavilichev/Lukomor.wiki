@@ -29,4 +29,4 @@ public static void Run() {
 [Game.GetRepository\<T\>()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Game.GetRepository())<br>
 [Game.GetRepositories\<T\>()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Game.GetRepositories())<br>
 [Game.SaveGame()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Game.SaveGame())<br>
-Game.SaveGameAsync()<br>
+[Game.SaveGameAsync()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Game.SaveGameAsync())
