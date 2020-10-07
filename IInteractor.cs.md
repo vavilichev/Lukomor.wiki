@@ -1,4 +1,4 @@
-Interactor handles data that stored in repositories. You can use interactors with separate features. For example: BankInteractor - used for handle currency data, InventoryInteractor - used for handle inventory data (e.x. decided which object is available and which one is not).
+Interactor handles data that stored in [repositories](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.cs). You can use interactors with separate features. For example: BankInteractor - used for handle currency data, InventoryInteractor - used for handle inventory data (e.x. decided which object is available and which one is not).
 
 ### Properties
 | Property Name | Description |
