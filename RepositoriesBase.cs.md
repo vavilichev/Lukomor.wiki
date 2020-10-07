@@ -17,5 +17,5 @@ RepositoriesBase.InitializeAllRepositories()<br>
 RepositoriesBase.StartAllRepositories()<br>
 RepositoriesBase.SaveAllRepositories()<br>
 RepositoriesBase.SaveAllRepositoriesAsync()<br>
-RepositoriesBase.GetRepository<T>()<br>
-RepositoriesBase.GetRepositories<T>()
+RepositoriesBase.GetRepository\<T\>()<br>
+RepositoriesBase.GetRepositories\<T\>()
