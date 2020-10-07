@@ -1,8 +1,10 @@
 Interface that controls all scenes and all repositories and interactors of that scenes. Create inherited class for your own project.
 
 ### Events
-ISceneManager.OnSceneLoadStartedEvent<br>
-ISceneManager.OnSceneLoadCompletedEvent
+| Event Name | Description |
+| ------------- | ------------- |
+| OnSceneLoadStartedEvent | Handled when scene loading started |
+| OnSceneLoadCompletedEvent | Handled when scene loading ended |
 
 ### Properties
 | Property Name | Description |
