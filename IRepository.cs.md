@@ -1,4 +1,4 @@
-Repository handle and storages piece of data in the game. You can use repositories with separate features. For example: BankRepository - contains game currencyes state, InventoryRepository contains player inventory state.
+Repository storages piece of data in the game. You can use repositories with separate features. For example: BankRepository - contains game currencyes state, InventoryRepository contains player inventory state.
 
 ### Properties
 | Property Name | Description |
