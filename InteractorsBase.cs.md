@@ -13,7 +13,7 @@ public InteractorsBase(ISceneConfig sceneConfig)
 
 ### Methods
 [InteractorsBase.CreateAllInteractors()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/InteractorsBase.CreateAllInteractors())<br>
-InteractorsBase.InitializeAllInteractors()<br>
+[InteractorsBase.InitializeAllInteractors()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/InteractorsBase.InitializeAllInteractors())<br>
 InteractorsBase.StartAllInteractors()<br>
 InteractorsBase.GetInteractor\<T\>()<br>
 InteractorsBase.GetInteractors\<T\>()
