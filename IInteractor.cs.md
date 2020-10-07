@@ -1,0 +1,14 @@
+Interactor handles data that stored in repositories. You can use interactors with separate features. For example: BankInteractor - used for handle currency data, InventoryInteractor - used for handle inventory data (e.x. decided which object is available and which one is not).
+
+### Properties
+| Property Name | Description |
+| ------------- | ------------- |
+| isInitialized | shows interactor initializing status |
+
+### Methods
+IInteractor.OnCreate()<br>
+IInteractor.InitializeAsync()<br>
+IInteractor.Start()<br>
+IInteractor.GetStatusStartInitializing()<br>
+IInteractor.GetStatusCompleteInitializing()<br>
+IInteractor.GetStatusStart()<br>
