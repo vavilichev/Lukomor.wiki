@@ -6,7 +6,7 @@ Interactor handles data that stored in [repositories](https://github.com/vavilic
 | isInitialized | shows interactor initializing status |
 
 ### Methods
-IInteractor.OnCreate()<br>
+[IInteractor.OnCreate()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IInteractor.OnCreate())<br>
 IInteractor.InitializeAsync()<br>
 IInteractor.Start()<br>
 IInteractor.GetStatusStartInitializing()<br>
