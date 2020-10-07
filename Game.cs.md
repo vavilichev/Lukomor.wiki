@@ -23,10 +23,10 @@ public static void Run() {
 | OnGameInitializedEvent | Static event that handled when game completely initialized. |
 
 ### Methods
-Game.Initialize()
-Game.GetInteractor<T>()
-Game.GetInteractors<T>()
-Game.GetRepository<T>()
-Game.GetRepositories<T>()
-Game.SaveGame()
-Game.SaveGameAsync()
+[Game.Initialize()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Game.Initialize())<br>
+Game.GetInteractor<T>()<br>
+Game.GetInteractors<T>()<br>
+Game.GetRepository<T>()<br>
+Game.GetRepositories<T>()<br>
+Game.SaveGame()<br>
+Game.SaveGameAsync()<br>
