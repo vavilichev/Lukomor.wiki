@@ -23,4 +23,10 @@ public static void Run() {
 | OnGameInitializedEvent | Static event that handled when game completely initialized. |
 
 ### Methods
-
+Game.Initialize()
+Game.GetInteractor<T>()
+Game.GetInteractors<T>()
+Game.GetRepository<T>()
+Game.GetRepositories<T>()
+Game.SaveGame()
+Game.SaveGameAsync()
