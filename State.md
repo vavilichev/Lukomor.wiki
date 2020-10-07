@@ -1,4 +1,4 @@
-Static enum property that presents actual state of entity (game, repository, interactor, etc). 
+Static enum property that presents actual state of entity in game architecture (game, repository, interactor, etc). 
 
 #### Values:
 * NotInitialized
