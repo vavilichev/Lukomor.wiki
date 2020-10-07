@@ -12,7 +12,7 @@ public InteractorsBase(ISceneConfig sceneConfig)
 | OnInteractorBaseStatusChangedEvent(string statusText) | This method can used for debugging. Called before each interactor starts initializing and after that |
 
 ### Methods
-InteractorsBase.CreateAllInteractors()<br>
+[InteractorsBase.CreateAllInteractors()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/InteractorsBase.CreateAllInteractors())<br>
 InteractorsBase.InitializeAllInteractors()<br>
 InteractorsBase.StartAllInteractors()<br>
 InteractorsBase.GetInteractor\<T\>()<br>
