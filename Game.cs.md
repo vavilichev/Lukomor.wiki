@@ -28,5 +28,5 @@ public static void Run() {
 [Game.GetInteractors\<T\>()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Game.GetInteractors())<br>
 [Game.GetRepository\<T\>()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Game.GetRepository())<br>
 [Game.GetRepositories\<T\>()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Game.GetRepositories())<br>
-Game.SaveGame()<br>
+[Game.SaveGame()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Game.SaveGame())<br>
 Game.SaveGameAsync()<br>
