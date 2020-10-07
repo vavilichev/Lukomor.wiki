@@ -3,4 +3,4 @@
 Returns IEnumerable\<T\> of repositories.<br>
 
 where **T** is inherited from IRepository.<br>
-It is a static method that tryes to get all repositories of type **T** from active scene data.
+It is a static method that tryes to get all [repositories](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.cs) of type **T** from active [scene](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IScene.cs) data.
