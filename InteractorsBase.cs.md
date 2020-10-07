@@ -1,0 +1,19 @@
+Base of interactors. All clear.
+
+### Constructors
+You create InteractorsBase instance with [ISceneConfig](https://github.com/vavilichev/UnityCodeArchitecture/wiki/ISceneConfig) parameter. Because every scene can contain different list of interactors.
+```
+public InteractorsBase(ISceneConfig sceneConfig)
+```
+
+### Events
+| Event Name | Description |
+| ------------- | ------------- |
+| OnInteractorBaseStatusChangedEvent(string statusText) | This method can used for debugging. Called before each interactor starts initializing and after that |
+
+### Methods
+InteractorsBase.CreateAllInteractors()<br>
+InteractorsBase.InitializeAllInteractors()<br>
+InteractorsBase.StartAllInteractors()<br>
+InteractorsBase.GetInteractor\<T\>()<br>
+InteractorsBase.GetInteractors\<T\>()
