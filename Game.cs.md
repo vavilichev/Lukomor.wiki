@@ -24,7 +24,7 @@ public static void Run() {
 
 ### Methods
 [Game.Initialize()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Game.Initialize())<br>
-Game.GetInteractor\<T\>()<br>
+[Game.GetInteractor\<T\>()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Game.GetInteractor%5C-T%5C-())<br>
 Game.GetInteractors\<T\>()<br>
 Game.GetRepository\<T\>()<br>
 Game.GetRepositories\<T\>()<br>
