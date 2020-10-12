@@ -1,4 +1,4 @@
-GameManager - is optional MonoBehaviour object that conveniently handles game events like Pause/Unpause, Focuse/Unfocuse and quit. To use it just place empty object to the start scene and add GameManager component. Off course you can expand it's behavior with class inherited from GameManager.
+GameManager - is optional MonoBehaviour object that conveniently handles game events like Pause/Unpause, Focuse/Unfocuse and Quit. To use it just place empty object to the start scene and add GameManager component. Off course you can expand it's behavior with class inherited from GameManager.
 
 ## Events
 | Event Name | Description |
