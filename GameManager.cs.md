@@ -10,10 +10,10 @@ GameManager - is optional MonoBehaviour object that conveniently handles game ev
 | OnApplicationQuitEvent | Static event. Handled when application quitted (MonoBehaviour.OnApplicationQuit)|
 
 ## Methods
-GameManager.OnStart()<br>
-GameManager.OnApplicationPaused()<br>
-GameManager.OnApplicationUnpaused()<br>
-GameManager.OnApplicationFocused()<br>
-GameManager.OnApplicationUnfocused()<br>
-GameManager.OnApplicationQuitted()<br>
+[GameManager.OnStart()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/GameManager.OnStart())<br>
+[GameManager.OnApplicationPaused()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/GameManager.OnApplicationPaused())<br>
+[GameManager.OnApplicationUnpaused()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/GameManager.OnApplicationUnpaused())<br>
+[GameManager.OnApplicationFocused()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/GameManager.OnApplicationFocused())<br>
+[GameManager.OnApplicationUnfocused()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/GameManager.OnApplicationUnfocused())<br>
+[GameManager.OnApplicationQuitted()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/GameManager.OnApplicationQuitted())<br>
 
