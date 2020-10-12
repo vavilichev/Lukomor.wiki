@@ -3,8 +3,17 @@ GameManager - is optional MonoBehaviour object that conveniently handles game ev
 ## Events
 | Event Name | Description |
 |------------|-------------|
-| OnApplicationPausedEvent | Handled when application paused (MonoBehaviour.OnApplicationPause(true))|
-| OnApplicationUnpausedEvent | Handled when application unpaused (MonoBehaviour.OnApplicationPause(false))|
-| OnApplicationFocusedEvent | Handled when application focused (MonoBehaviour.OnApplicationFocuse(true))|
-| OnApplicationUnfocusedEvent | Handled when application unfocused (MonoBehaviour.OnApplicationFocuse(false))|
-| OnApplicationQuitEvent | Handled when application quitted (MonoBehaviour.OnApplicationQuit)|
+| OnApplicationPausedEvent | Static event. Handled when application paused (MonoBehaviour.OnApplicationPause(true))|
+| OnApplicationUnpausedEvent | Static event. Handled when application unpaused (MonoBehaviour.OnApplicationPause(false))|
+| OnApplicationFocusedEvent | Static event. Handled when application focused (MonoBehaviour.OnApplicationFocuse(true))|
+| OnApplicationUnfocusedEvent | Static event. Handled when application unfocused (MonoBehaviour.OnApplicationFocuse(false))|
+| OnApplicationQuitEvent | Static event. Handled when application quitted (MonoBehaviour.OnApplicationQuit)|
+
+## Methods
+GameManager.OnStart()<br>
+GameManager.OnApplicationPaused()<br>
+GameManager.OnApplicationUnpaused()<br>
+GameManager.OnApplicationFocused()<br>
+GameManager.OnApplicationUnfocused()<br>
+GameManager.OnApplicationQuitted()<br>
+
