@@ -7,8 +7,8 @@ Interactor handles data that stored in [repositories](https://github.com/vavilic
 
 ### Methods
 [IInteractor.OnCreate()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IInteractor.OnCreate())<br>
-IInteractor.InitializeAsync()<br>
-IInteractor.Start()<br>
+[IInteractor.InitializeAsync()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IInteractor.InitializeAsync())<br>
+[IInteractor.Start()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IInteractor.Start())<br>
 IInteractor.GetStatusStartInitializing()<br>
 IInteractor.GetStatusCompleteInitializing()<br>
 IInteractor.GetStatusStart()<br>
