@@ -15,15 +15,15 @@ It is base realization of [IInteractor.cs](https://github.com/vavilichev/UnityCo
 ### Methods
 [Interactor.OnCreate()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IInteractor.OnCreate())<br>
 [Interactor.InitializeAsync()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IInteractor.InitializeAsync())<br>
-Interactor.Initialize()<br>
-Interactor.InitializeRoutine()<br>
-Interactor.OnInitialized()<br>
+[Interactor.Initialize()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Interactor.Initialize())<br>
+[Interactor.InitializeRoutine()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Interactor.InitializeRoutine())<br>
+[Interactor.OnInitialized()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Interactor.OnInitialized())<br>
 [Interactor.Start()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IInteractor.Start())<br>
-Interactor.OnStart()<br>
+[Interactor.OnStart()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Interactor.OnStart())<br>
 [Interactor.GetStatusStartInitializing()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IInteractor.GetStatusStartInitializing())<br>
 [Interactor.GetStatusCompleteInitializing()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IInteractor.GetStatusCompleteInitializing())<br>
 [Interactor.GetStatusStart()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IInteractor.GetStatusStart())<br>
-Interactor.GetInteractor\<T\>()<br>
-Interactor.GetRepository\<T\>()<br>
-Interactor.GetInteractors\<T\>()<br>
-Interactor.Repositories\<T\>()<br>
+[Interactor.GetInteractor\<T\>()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Interactor.GetInteractor())<br>
+[Interactor.GetRepository\<T\>()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Interactor.GetRepository())<br>
+[Interactor.GetInteractors\<T\>()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Interactor.GetInteractors())<br>
+[Interactor.Repositories\<T\>()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Interactor.GetRepositories())<br>
