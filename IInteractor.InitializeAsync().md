@@ -2,4 +2,4 @@
 
 Returns **Coroutine**.
 
-This method used in classes inherited from Interactor.cs. You can initialize interactor smoothly here. For example download something from the server.
+This method allows you to initialize your interactors smoothly. For expanding this method just override InitializeRoutine() method of Interactor.cs class.
