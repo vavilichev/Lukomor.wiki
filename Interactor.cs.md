@@ -13,16 +13,16 @@ It is base realization of [IInteractor.cs](https://github.com/vavilichev/UnityCo
 | isInitialized | true if state is State.Initialized |
 
 ### Methods
-Interactor.OnCreate()<br>
-Interactor.InitializeAsync()<br>
+[Interactor.OnCreate()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IInteractor.OnCreate())<br>
+[Interactor.InitializeAsync()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IInteractor.InitializeAsync())<br>
 Interactor.Initialize()<br>
 Interactor.InitializeRoutine()<br>
 Interactor.OnInitialized()<br>
-Interactor.Start()<br>
+[Interactor.Start()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IInteractor.Start())<br>
 Interactor.OnStart()<br>
-Interactor.GetStatusStartInitializing()<br>
-Interactor.GetStatusCompleteInitializing()<br>
-Interactor.GetStatusStart()<br>
+[Interactor.GetStatusStartInitializing()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IInteractor.GetStatusStartInitializing())<br>
+[Interactor.GetStatusCompleteInitializing()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IInteractor.GetStatusCompleteInitializing())<br>
+[Interactor.GetStatusStart()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IInteractor.GetStatusStart())<br>
 Interactor.GetInteractor\<T\>()<br>
 Interactor.GetRepository\<T\>()<br>
 Interactor.GetInteractors\<T\>()<br>
