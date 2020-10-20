@@ -11,4 +11,4 @@ Interactor handles data that stored in [repositories](https://github.com/vavilic
 [IInteractor.Start()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IInteractor.Start())<br>
 [Interactor.GetStatusStartInitializing()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Interactor.GetStatusStartInitializing())<br>
 [IInteractor.GetStatusCompleteInitializing()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IInteractor.GetStatusCompleteInitializing())<br>
-IInteractor.GetStatusStart()<br>
+[IInteractor.GetStatusStart()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IInteractor.GetStatusStart())<br>
