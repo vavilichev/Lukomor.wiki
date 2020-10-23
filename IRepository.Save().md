@@ -6,5 +6,6 @@ This is virtual method. You can override this method and make your own saving da
 ```
 public override void Save() {
    var repoData = this.GetRepoData();
-   PrefsStorage.SetCustom(PREF_KEY_CURRENCY_DATA, repoData);}
+   PrefsStorage.SetCustom(PREF_KEY_CURRENCY_DATA, repoData);
+}
 ```
