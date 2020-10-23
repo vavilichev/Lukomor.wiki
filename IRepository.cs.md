@@ -18,4 +18,4 @@ IRepository.UploadRepoData()<br>
 IRepository.GetStatusStartInitializing()<br>
 [IRepository.GetStatusStartInitializing()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.GetStatusStartInitializing())<br>
 [IRepository.GetStatusCompleteInitializing()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.GetStatusCompleteInitializing())<br>
-IRepository.GetStatusStart()
+[IRepository.GetStatusStart()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/%23%23-IInteractor.GetStatusStart())<br>
