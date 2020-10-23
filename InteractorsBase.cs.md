@@ -16,4 +16,4 @@ public InteractorsBase(ISceneConfig sceneConfig)
 [InteractorsBase.InitializeAllInteractors()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/InteractorsBase.InitializeAllInteractors())<br>
 [InteractorsBase.StartAllInteractors()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/InteractorsBase.StartAllInteractors())<br>
 [InteractorsBase.GetInteractor\<T\>()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/InteractorsBase.GetInteractor())<br>
-[Game.GetInteractors\<T\>()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Game.GetInteractors())<br>
+[InteractorsBase.GetInteractors\<T\>()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/InteractorsBase.GetInteractors())<br>
