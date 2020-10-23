@@ -8,6 +8,7 @@ Repository storages piece of data in the game. You can use repositories with sep
 
 ### Methods
 [IRepository.OnCreate()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.OnCreate())<br>
+[IRepository.InitializeAsync()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.InitializeAsync())<br>
 IRepository.InitializeAsync()<br>
 IRepository.Start()<br>
 IRepository.Save()<br>
