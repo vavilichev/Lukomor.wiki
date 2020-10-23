@@ -7,7 +7,7 @@ Repository.cs has a virtual method SaveAsyncRoutine() that implements default re
 ### Default relization
 ```
 protected virtual IEnumerator SaveAsyncRoutine() {
-            this.Save();
-            yield break;
-        }
+   this.Save();
+   yield break;
+}
 ```
