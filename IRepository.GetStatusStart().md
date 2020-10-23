@@ -1,4 +1,4 @@
-## IInteractor.GetStatusStart()
+## IRepository.GetStatusStart()
 
 Returns **string**.
 
