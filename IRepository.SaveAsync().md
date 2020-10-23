@@ -4,12 +4,10 @@ Returns [**Coroutine**](https://docs.unity3d.com/ru/2019.4/Manual/Coroutines.htm
 
 Repository.cs has a virtual method SaveAsyncRoutine() that implements default realization. You can override it in your own repositories.
 
-
+### Default relization
 ```
 protected virtual IEnumerator SaveAsyncRoutine() {
             this.Save();
             yield break;
         }
-```
-
 ```
