@@ -2,4 +2,4 @@
 
 Returns RepoData.cs.
 
-Get default RepoData.cs of the repository. See details RepoData.cs .
+Get default RepoData of the repository. See details of RepoData.cs.
