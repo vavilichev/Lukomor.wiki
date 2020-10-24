@@ -1,0 +1,3 @@
+## protected virtual void Repository.OnStart()
+
+This method is empty in [Repository.cs](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Interactor.cs) and you can override it in your own repositories. This method called in the [Repository.Start()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.Start()) method. All of [interactors](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IInteractor.cs) and [repositories](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.cs) are available here and ofcourse they are already initialized.
