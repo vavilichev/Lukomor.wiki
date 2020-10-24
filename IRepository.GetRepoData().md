@@ -1,5 +1,5 @@
 ## IRepository.GetRepoData()
 
-Returns RepoData.cs.
+Returns [RepoData.cs](https://github.com/vavilichev/UnityCodeArchitecture/wiki/RepoData.cs).
 
-Get actual RepoData of the repository. See details of RepoData.cs.
+Get actual [RepoData](https://github.com/vavilichev/UnityCodeArchitecture/wiki/RepoData.cs) of the [repository](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.cs). See details of [RepoData.cs](https://github.com/vavilichev/UnityCodeArchitecture/wiki/RepoData.cs).
