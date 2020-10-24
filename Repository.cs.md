@@ -11,6 +11,7 @@ It is base realization of [IRepository.cs](https://github.com/vavilichev/UnityCo
 | ------------- | ------------- |
 | state | [state](https://github.com/vavilichev/UnityCodeArchitecture/wiki/State) of initializing of repository |
 | isInitialized | true if state is State.Initialized |
+| id | identificator of repository |
 
 ### Methods
 [Repository.OnCreate()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.OnCreate())<br>
