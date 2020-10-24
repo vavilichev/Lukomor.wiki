@@ -6,7 +6,7 @@ This method returns log status of the [IRepository.cs](https://github.com/vavili
 
 ### Default realization:
 ```
-ublic string GetStatusStart() {
+public string GetStatusStart() {
    return $"REPO STARTED: {this.GetType()}";
 }
 ```
