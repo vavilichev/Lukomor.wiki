@@ -9,6 +9,9 @@ public override void Save() {
    PrefsStorage.SetCustom(PREF_KEY_CURRENCY_DATA, repoData);
 }
 ```
+<br>
+
+---
 
 What is the [RepoData.cs](https://github.com/vavilichev/UnityCodeArchitecture/wiki/RepoData.cs)?<br>
 What is the [this.GetRepoData()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.GetRepoData()) method?<br>
