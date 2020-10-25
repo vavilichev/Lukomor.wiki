@@ -10,4 +10,4 @@ public override void Save() {
 }
 ```
 
-What is [RepoData.cs](https://github.com/vavilichev/UnityCodeArchitecture/wiki/RepoData.cs)?
+What is the [RepoData.cs](https://github.com/vavilichev/UnityCodeArchitecture/wiki/RepoData.cs)?
