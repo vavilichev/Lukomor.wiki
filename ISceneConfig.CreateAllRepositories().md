@@ -19,4 +19,4 @@ public override Dictionary<Type, IRepository> CreateAllRepositories() {
 
 ---
 
-What is the [SceneConfigBase.CreateRepository\<T\>()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/SceneConfigBase.CreateRepository())?
+What is the [this.CreateRepository\<T\>()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/SceneConfigBase.CreateRepository())?
