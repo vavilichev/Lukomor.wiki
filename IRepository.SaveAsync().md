@@ -8,6 +8,6 @@ Returns [**Coroutine**](https://docs.unity3d.com/ru/2019.4/Manual/Coroutines.htm
 ```
 protected virtual IEnumerator SaveAsyncRoutine() {
    this.Save();
-   yield break;
+   yield return null;
 }
 ```
