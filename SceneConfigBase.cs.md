@@ -3,9 +3,9 @@ It is base realization of [ISceneConfig.cs](https://github.com/vavilichev/UnityC
 ```
 protected void CreateInteractor<T>(ref Dictionary<Type, IInteractor> interactorsMap)
 ```
-- this method create and add new [interactor](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IInteractor.cs) of type T to interactorsMap.<br><br>
+\- this method create and add new [interactor](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IInteractor.cs) of type T to interactorsMap.<br><br>
 
 ```
 protected void CreateRepository<T>(ref Dictionary<Type, IRepository> repositoriesMap)
 ```
-- this method create and add new [repository](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.cs) of type T to repositoriesMap.
+\- this method create and add new [repository](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.cs) of type T to repositoriesMap.
