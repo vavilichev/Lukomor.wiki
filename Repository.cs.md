@@ -30,9 +30,7 @@ It is base realization of [IRepository.cs](https://github.com/vavilichev/UnityCo
 [Repository.GetStatusStartInitializing()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.GetStatusStartInitializing())<br>
 [Repository.GetStatusCompleteInitializing()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.GetStatusCompleteInitializing())<br>
 [Repository.GetStatusStart()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.GetStatusStart())<br>
-[Repository.GetAdaptedVersion()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.GetAdaptedVersion())<br>
-[Repository.CreateAdapter()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.CreateAdapter())<br>
 [Repository.GetInteractor\<T\>()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Repository.GetInteractor())<br>
 [Repository.GetRepository\<T\>()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Repository.GetRepository())<br>
 [Repository.GetInteractors\<T\>()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Repository.GetInteractors())<br>
-[Repository.Repositories\<T\>()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Repository.GetRepositories())<br>
+[Repository.GetRepositories\<T\>()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Repository.GetRepositories())<br>
