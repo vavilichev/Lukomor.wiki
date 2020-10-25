@@ -11,3 +11,5 @@ public override void Save() {
 ```
 
 What is the [RepoData.cs](https://github.com/vavilichev/UnityCodeArchitecture/wiki/RepoData.cs)?
+What is the [this.GetRepoData()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.GetRepoData()) method?
+What is [PrefsStorage.cs](https://github.com/vavilichev/UnityCodeArchitecture/wiki/PrefsStorage.cs)?
