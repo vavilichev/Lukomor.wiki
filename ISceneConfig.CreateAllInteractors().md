@@ -1,4 +1,4 @@
-## Dictionary <Type, IRepository> ISceneConfig.CreateAllInteractors()
+## Dictionary <Type, IInteractor> ISceneConfig.CreateAllInteractors()
 
 Returnes dictionary with created [interactors](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IInteractor.cs).
 
@@ -7,7 +7,7 @@ This abstract method creates dictionary of all of interactors defined in the rea
 ### Example
 
 ```
-public override Dictionary<Type, IRepository> CreateAllInteractors() {
+public override Dictionary<Type, IInteractor> CreateAllInteractors() {
    var createdInteractors = new Dictionary<Type, IInteractor>();
    this.CreateInteractor<BankInteractor>(ref createdInteractors );
    this.CreateInteractor<LocalizationInteractor>(ref createdInteractors);
