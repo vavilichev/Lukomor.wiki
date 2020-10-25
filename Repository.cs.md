@@ -12,6 +12,7 @@ It is base realization of [IRepository.cs](https://github.com/vavilichev/UnityCo
 | state | [state](https://github.com/vavilichev/UnityCodeArchitecture/wiki/State) of initializing of repository |
 | isInitialized | true if state is State.Initialized |
 | id | identificator of repository |
+| version  | integer virtual variable that equals 1 by default. If you want to support version control - use this variable please |
 
 ### Methods
 [Repository.OnCreate()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.OnCreate())<br>
