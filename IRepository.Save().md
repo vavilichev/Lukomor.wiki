@@ -1,6 +1,6 @@
 ## IRepository.Save()
 
-This is virtual method. You can override this method and make your own saving data system. For example you can save data to [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html) or SaveFile.
+This is virtual method. You can override this method and make your own saving data system. For example you can save data to [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html) or SaveFile [(example)](https://answers.unity.com/questions/1300019/how-do-you-save-write-and-load-from-a-file.html).
 
 ### Example
 ```
