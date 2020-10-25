@@ -8,4 +8,4 @@ Configuerable interface for every scene.
 ### Methods
 [ISceneConfig.CreateAllRepositories()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/ISceneConfig.CreateAllRepositories())<br>
 [ISceneConfig.CreateAllInteractors()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/ISceneConfig.CreateAllInteractors())<br>
-ISceneConfig.CreateAllUIElements()
+ISceneConfig.CreateAllUIElements() // not implemented yet.
