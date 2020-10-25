@@ -11,3 +11,5 @@ protected virtual IEnumerator SaveAsyncRoutine() {
    yield return null;
 }
 ```
+
+What is the [this.Save()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.Save()) method?
