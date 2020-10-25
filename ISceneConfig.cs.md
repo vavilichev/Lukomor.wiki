@@ -1,4 +1,4 @@
-Configuerable interface for every scene. 
+Configuerable interface for every scene. You can write your own ISceneConfig realizations but I recommend you to use [SceneConfigBase.cs](https://github.com/vavilichev/UnityCodeArchitecture/wiki/SceneConfigBase.cs) class for convinient using this interface.
 
 ### Properties
 | Property Name | Description |
