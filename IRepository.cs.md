@@ -5,6 +5,7 @@ Repository storages piece of data in the game. You can use repositories with sep
 | ------------- | ------------- |
 | isInitialized  | shows repository initializing status |
 | id  | is the key for saving data |
+| version  | integer virtual variable that equals 1 by default. If you want to support version control - use this variable please |
 
 ### Methods
 [IRepository.OnCreate()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.OnCreate())<br>
