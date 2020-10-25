@@ -9,12 +9,12 @@ Interface that describes scene. Contains all required data for working in curren
 | uiController| (**HAS NO REALIZATION YET**) user interface controller for this scene |
 
 ### Methods
-IScene.CreateInstances()<br>
-IScene.InitializeAsync()<br>
-IScene.Start()<br>
-IScene.Save()<br>
-IScene.SaveAsync()<br>
-IScene.GetRepository<T>()<br>
-IScene.GetRepositories<T>()<br>
-IScene.GetInteractor<T>()<br>
-IScene.GetInteractors<T>()
+[IScene.CreateInstances()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IScene.CreateInstances())<br>
+[IScene.InitializeAsync()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IScene.InitializeAsync())<br>
+[IScene.Start()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IScene.Start())<br>
+[IScene.Save()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IScene.Save())<br>
+[IScene.SaveAsync()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IScene.SaveAsync())<br>
+[IScene.GetRepository\<T\>()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IScene.GetRepository())<br>
+[IScene.GetRepositories\<T\>()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IScene.GetRepositories())<br>
+[IScene.GetInteractor\<T\>()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IScene.GetInteractor())<br>
+[IScene.GetInteractors\<T\>()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IScene.GetInteractors())
