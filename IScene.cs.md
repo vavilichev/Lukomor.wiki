@@ -5,8 +5,8 @@ Interface that describes scene. Contains all required data for working in curren
 | ------------- | ------------- |
 | [sceneConfig](https://github.com/vavilichev/UnityCodeArchitecture/wiki/ISceneConfig.cs) | config class for this scene  |
 | [repositoriesBase](https://github.com/vavilichev/UnityCodeArchitecture/wiki/RepositoriesBase.cs) | repositories base for this scene |
-| interactorsBase| interactors base for this scene |
-| uiController| user interface controller for this scene |
+| [interactorsBase](https://github.com/vavilichev/UnityCodeArchitecture/wiki/InteractorsBase.cs)| interactors base for this scene |
+| uiController| (**HAS NO REALIZATION YET**) user interface controller for this scene |
 
 ### Methods
 IScene.CreateInstances()<br>
