@@ -14,7 +14,7 @@ public RepositoriesBase(ISceneConfig sceneConfig)
 ### Methods
 [RepositoriesBase.CreateAllRepositories()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/RepositoriesBase.CreateAllRepositories())<br>
 [RepositoriesBase.InitializeAllRepositories()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/RepositoriesBase.InitializeAllRepositories())<br>
-RepositoriesBase.StartAllRepositories()<br>
+[RepositoriesBase.StartAllRepositories()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/RepositoriesBase.StartAllRepositories())<br>
 RepositoriesBase.SaveAllRepositories()<br>
 RepositoriesBase.SaveAllRepositoriesAsync()<br>
 RepositoriesBase.GetRepository\<T\>()<br>
