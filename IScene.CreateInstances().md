@@ -12,4 +12,4 @@ public void CreateInstances() {
 ---
 
 What is [this.CreateAllRepositories()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Scene.CreateAllRepositories())?<br>
-What is [this..CreateAllInteractors()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Scene.CreateAllInteractors())?
+What is [this.CreateAllInteractors()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Scene.CreateAllInteractors())?
