@@ -1,4 +1,4 @@
-Interface that describes scene. Contains all required data for working in current scene.
+Interface that describes scene. Contains all required data for working in current scene. Base realization is [**Scene.cs**](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Scene.cs).
 
 ### Properties
 | Property Name  | Description |
