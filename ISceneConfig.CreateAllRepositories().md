@@ -9,8 +9,8 @@ This abstract method creates dictionary of all of repositories defined in the re
 ```
 public override Dictionary<Type, IRepository> CreateAllRepositories() {
    var createdRepositories = new Dictionary<Type, IRepository>();
-   this.CreateRepository<BankRepository>(ref createdRepositories);
-   this.CreateRepository<LocalizationRepository>(ref createdRepositories);
+   this.CreateRepository<BankRepository>(createdRepositories);
+   this.CreateRepository<LocalizationRepository>(createdRepositories);
    // etc...
             
    return createdRepositories;
