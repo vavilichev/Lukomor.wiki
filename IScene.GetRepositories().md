@@ -1,4 +1,4 @@
-## IScene. GetRepositories\<T\>()
+## IScene.GetRepositories\<T\>()
 
 Returns IEnumerable of [repositories](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.cs) of type **T**.
 
