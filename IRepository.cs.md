@@ -11,8 +11,6 @@ Repository storages piece of data in the game. You can use repositories with sep
 [IRepository.OnCreate()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.OnCreate())<br>
 [IRepository.InitializeAsync()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.InitializeAsync())<br>
 [IRepository.Start()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.Start())<br>
-[IRepository.Save()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.Save())<br>
-[IRepository.SaveAsync()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.SaveAsync())<br>
 [IRepository.GetRepoData()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.GetRepoData())<br>
 [IRepository.GetRepoDataDefault()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.GetRepoDataDefault())<br>
 [IRepository.UploadRepoData()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.UploadRepoData())<br>
