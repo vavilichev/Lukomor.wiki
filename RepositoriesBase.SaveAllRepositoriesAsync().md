@@ -1,3 +1,0 @@
-## RepositoriesBase.SaveAllRepositoriesAsync()
-
-This method saves all repositories asynchrous by calling [IRepository.SaveAsync()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.SaveAsync()) method of each [repository](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.cs) in [RepositoriesBase.cs](https://github.com/vavilichev/UnityCodeArchitecture/wiki/RepositoriesBase.cs) class. 
