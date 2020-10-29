@@ -9,8 +9,8 @@ This abstract method creates dictionary of all of interactors defined in the rea
 ```
 public override Dictionary<Type, IInteractor> CreateAllInteractors() {
    var createdInteractors = new Dictionary<Type, IInteractor>();
-   this.CreateInteractor<BankInteractor>(ref createdInteractors );
-   this.CreateInteractor<LocalizationInteractor>(ref createdInteractors);
+   this.CreateInteractor<BankInteractor>(createdInteractors );
+   this.CreateInteractor<LocalizationInteractor>(createdInteractors);
    // etc...
             
    return createdInteractors;
