@@ -1,1 +1,1 @@
-Description
+This interface uses for flexible structure of Storage. Thanks to this interface you can make different behaviors of the Storage and save data to PlayerPrefs, files or servers and another places.
