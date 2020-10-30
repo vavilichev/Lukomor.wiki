@@ -25,3 +25,7 @@ public class ExampleRepoEntity : IRepoEntity {
    }
 }
 ```
+
+---
+
+What is the [JsonUtility.ToJson()](https://docs.unity3d.com/ScriptReference/JsonUtility.ToJson.html)?
