@@ -19,3 +19,7 @@ public RepoData Adapt(RepoData oldRepoData) {
    return new RepoData(oldRepoData.id, newRepoEntity, newVersion);
 }
 ```
+
+---
+
+What is the [RepoEntity](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepoEntity.cs)?
