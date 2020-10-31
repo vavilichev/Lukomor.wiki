@@ -10,7 +10,7 @@ This interface uses for flexible structuring of [Storage](https://github.com/vav
 
 | Property Name | Description |
 |------------|-------------|
-| repoDataMap | DIctionary with all RepoData of all repositories at the scene |
+| repoDataMap | Dictionary with all [RepoData](https://github.com/vavilichev/UnityCodeArchitecture/wiki/RepoData.RepoData) of all [repositories](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.cs) at the [Scene](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IScene.cs) |
 | isInitialized | Current status |
 | isOnProcess | Equals true if Storage is on loading process |
 
@@ -37,9 +37,3 @@ I[StorageBehavior.SetCustom()](https://github.com/vavilichev/UnityCodeArchitectu
 [IStorageBehavior.GetEnum()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.GetEnum())<br>
 [IStorageBehavior.GetCustom()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.GetCustom())<br>
 [IStorageBehavior.GetRepoData()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.GetRepoData())<br>
-
----
-
-What is the [RepoData](https://github.com/vavilichev/UnityCodeArchitecture/wiki/RepoData.RepoData)?<br>
-What is the [Scene](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IScene.cs)?<br>
-What is the [Repository](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.cs)?<br>
