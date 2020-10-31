@@ -28,7 +28,7 @@ This interface uses for flexible structuring of [Storage](https://github.com/vav
 [IStorageBehavior.SetBool()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.SetBool())<br>
 [IStorageBehavior.SetString()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.SetString())<br>
 [IStorageBehavior.SetEnum()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.SetEnum())<br>
-I[StorageBehavior.SetCustom()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehavior.SetCustom())<br>
+[IStorageBehavior.SetCustom()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehavior.SetCustom())<br>
 [IStorageBehavior.SetRepoData()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.SetRepoData())<br>
 [IStorageBehavior.GetFloat()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.GetFloat())<br>
 [IStorageBehavior.GetInteger()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.GetInteger())<br>
