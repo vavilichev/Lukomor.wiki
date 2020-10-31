@@ -4,7 +4,7 @@ This interface uses for flexible structuring of [Storage](https://github.com/vav
 
 | Event Name | Description |
 |------------|-------------|
-| OnStorageLoadedEvent | Handled when storage completely loaded |
+| OnStorageLoadedEvent | Handled when storage behavior completely loaded |
 
 ## Properties
 
