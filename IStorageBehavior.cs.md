@@ -40,6 +40,6 @@ I[StorageBehavior.SetCustom()](https://github.com/vavilichev/UnityCodeArchitectu
 
 ---
 
-What is the [RepoData](https://github.com/vavilichev/UnityCodeArchitecture/wiki/RepoData.RepoData?<br>
-What is the [Scene](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IScene.cs?<br>
-What is the [Repository](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.cs?<br>
+What is the [RepoData](https://github.com/vavilichev/UnityCodeArchitecture/wiki/RepoData.RepoData)?<br>
+What is the [Scene](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IScene.cs)?<br>
+What is the [Repository](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.cs)?<br>
