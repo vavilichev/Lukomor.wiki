@@ -1,3 +1,3 @@
-## IStorageBehavior.ClearAll(string key)
+## IStorageBehavior.ClearAll()
 
-Remove all objects from [Storage](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Storage.cs).
+Remove all objects from [Storage](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Storage.cs).a
