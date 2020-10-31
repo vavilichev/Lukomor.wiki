@@ -16,7 +16,24 @@ This interface uses for flexible structuring of Storage. Thanks to this interfac
 
 ## Methods
 
-IStorageBehavior.()<br>
-IStorageBehavior.()<br>
-IStorageBehavior.()<br>
-IStorageBehavior.()<br>
+IStorageBehavior.Load()<br>
+IStorageBehavior.LoadAsync()<br>
+IStorageBehavior.HasObject()<br>
+IStorageBehavior.ClearKey()<br>
+IStorageBehavior.CLearAll()<br>
+IStorageBehavior.SaveAllRepositories()<br>
+IStorageBehavior.SaveAllRepositoriesAsync()<br>
+IStorageBehavior.SetFloat()<br>
+IStorageBehavior.SetInteger()<br>
+IStorageBehavior.SetBool()<br>
+IStorageBehavior.SetString()<br>
+IStorageBehavior.SetEnum()<br>
+IStorageBehavior.SetCustom()<br>
+IStorageBehavior.SetRepoData()<br>
+IStorageBehavior.GetFloat()<br>
+IStorageBehavior.GetInteger()<br>
+IStorageBehavior.GetBool()<br>
+IStorageBehavior.GetString()<br>
+IStorageBehavior.GetEnum()<br>
+IStorageBehavior.GetCustom()<br>
+IStorageBehavior.GetRepoData()<br>
