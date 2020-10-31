@@ -10,7 +10,7 @@ This interface uses for flexible structuring of [Storage](https://github.com/vav
 
 | Property Name | Description |
 |------------|-------------|
-| repoDataMap | Dictionary with all [RepoData](https://github.com/vavilichev/UnityCodeArchitecture/wiki/RepoData.RepoData) of all [repositories](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.cs) at the [Scene](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IScene.cs) |
+| repoDataMap | Dictionary with all [RepoData](https://github.com/vavilichev/UnityCodeArchitecture/wiki/RepoData.cs) of all [repositories](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.cs) at the [Scene](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IScene.cs) |
 | isInitialized | Current status |
 | isOnProcess | Equals true if Storage is on loading process |
 
