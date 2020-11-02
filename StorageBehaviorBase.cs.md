@@ -21,7 +21,7 @@ This clas has only four realized methods:<br>
 [StorageBehaviorBase.SaveAllRepositories()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehaviorBase.SaveAllRepositories())<br>
 [StorageBehaviorBase.SaveAllRepositoriesAsync()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehaviorBase.SaveAllRepositoriesAsync())<br>
 
-And another method are abstract and has no realization:<br>
+And another methods are abstract and has no realization:<br>
 [StorageBehavior.HasObject()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.HasObject())<br>
 [StorageBehavior.ClearKey()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.ClearKey())<br>
 [StorageBehavior.ClearAll()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.ClearAll())<br>
