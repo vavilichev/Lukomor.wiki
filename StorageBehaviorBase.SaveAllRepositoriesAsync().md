@@ -1,4 +1,4 @@
-## StorageBehaviorBase.SaveAllRepositoriesAsync(Scene scene)
+## StorageBehaviorBase.SaveAllRepositoriesAsync(Scene scene, UnityAction callback = null)
 
 Returns [Coroutine](https://docs.unity3d.com/ScriptReference/Coroutine.html).
 
