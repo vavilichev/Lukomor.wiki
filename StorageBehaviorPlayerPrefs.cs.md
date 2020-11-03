@@ -1,4 +1,4 @@
-Default realization of the IStorageBehavior.cs class that inherited from StorageBehaviorBase.cs. It stored data in PlayerPrefs.
+Default realization of the [IStorageBehavior.cs](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.cs) class that inherited from [StorageBehaviorBase.cs](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehaviorBase.cs). It stored data in [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html).
 
 ## Events
 
@@ -6,46 +6,24 @@ Default realization of the IStorageBehavior.cs class that inherited from Storage
 |------------|-------------|
 | OnStorageLoadedEvent | Handled when storage behavior completely loaded |
 
-## Properties
+## Overrided methods
 
-| Property Name | Description |
-|------------|-------------|
-| repoDataMap | Dictionary with all [RepoData](https://github.com/vavilichev/UnityCodeArchitecture/wiki/RepoData.cs) of all [repositories](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.cs) at the [Scene](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IScene.cs) |
-| isInitialized | Current status |
-| isOnProcess | Equals true if Storage is on loading process |
-
-## Methods
-This clas has only four realized methods:<br>
-[StorageBehaviorBase.Load()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehaviorBase.Load())<br>
-[StorageBehaviorBase.LoadAsync()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehaviorBase.LoadAsync())<br>
-[StorageBehaviorBase.SaveAllRepositories()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehaviorBase.SaveAllRepositories())<br>
-[StorageBehaviorBase.SaveAllRepositoriesAsync()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehaviorBase.SaveAllRepositoriesAsync())<br>
-
-And another methods are abstract and has no realization:<br>
-[StorageBehavior.HasObject()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.HasObject())<br>
-[StorageBehavior.ClearKey()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.ClearKey())<br>
-[StorageBehavior.ClearAll()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.ClearAll())<br>
-[StorageBehavior.SetFloat()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.SetFloat())<br>
-[StorageBehavior.SetInteger()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.SetInteger())<br>
-[StorageBehavior.SetBool()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.SetBool())<br>
-[StorageBehavior.SetString()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.SetString())<br>
-[StorageBehavior.SetEnum()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.SetEnum())<br>
-[StorageBehavior.SetCustom()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehavior.SetCustom())<br>
-[StorageBehavior.SetRepoData()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.SetRepoData())<br>
-[StorageBehavior.GetFloat()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.GetFloat())<br>
-[StorageBehavior.GetInteger()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.GetInteger())<br>
-[StorageBehavior.GetBool()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.GetBool())<br>
-[StorageBehavior.GetString()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.GetString())<br>
-[StorageBehavior.GetEnum()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.GetEnum())<br>
-[StorageBehavior.GetCustom()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.GetCustom())<br>
-[StorageBehavior.GetRepoData()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.GetRepoData())<br>
+[StorageBehaviorPlayerPrefs.HasObject()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehaviorPlayerPrefs.HasObject())<br>
+[StorageBehaviorPlayerPrefs.ClearKey()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehaviorPlayerPrefs.ClearKey())<br>
+[StorageBehaviorPlayerPrefs.ClearAll()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehaviorPlayerPrefs.ClearAll())<br>
+[StorageBehaviorPlayerPrefs.SetFloat()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehaviorPlayerPrefs.SetFloat())<br>
+[StorageBehaviorPlayerPrefs.SetInteger()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehaviorPlayerPrefs.SetInteger())<br>
+[StorageBehaviorPlayerPrefs.SetBool()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehaviorPlayerPrefs.SetBool())<br>
+[StorageBehaviorPlayerPrefs.SetString()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehaviorPlayerPrefs.SetString())<br>
+[StorageBehaviorPlayerPrefs.SetEnum()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehaviorPlayerPrefs.SetEnum())<br>
+[StorageBehaviorPlayerPrefs.SetCustom()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehaviorPlayerPrefs.SetCustom())<br>
+[StorageBehaviorPlayerPrefs.SetRepoData()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehaviorPlayerPrefs.SetRepoData())<br>
+[StorageBehaviorPlayerPrefs.GetFloat()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehaviorPlayerPrefs.GetFloat())<br>
+[StorageBehaviorPlayerPrefs.GetInteger()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehaviorPlayerPrefs.GetInteger())<br>
+[StorageBehaviorPlayerPrefs.GetBool()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehaviorPlayerPrefs.GetBool())<br>
+[StorageBehaviorPlayerPrefs.GetString()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehaviorPlayerPrefs.GetString())<br>
+[StorageBehaviorPlayerPrefs.GetEnum()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehaviorPlayerPrefs.GetEnum())<br>
+[StorageBehaviorPlayerPrefs.GetCustom()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehaviorPlayerPrefs.GetCustom())<br>
+[StorageBehaviorPlayerPrefs.GetRepoData()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehaviorPlayerPrefs.GetRepoData())<br>
 
 ---
-
-### WARNING!
-Also this class implements come convinient protected methods:<br>
-[StorageBehaviorBase.BoolToInteger()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehaviorBase.BoolToInteger())<br>
-[StorageBehaviorBase.IntToBool()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehaviorBase.IntToBool())<br>
-[StorageBehaviorBase.Encrypt()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehaviorBase.Encrypt())<br>
-[StorageBehaviorBase.Decrypt()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/StorageBehaviorBase.Decrypt())<br>
-P.S. Keys for encryption and decriprion stored at the top of StorageBehaviorBase.cs class.
