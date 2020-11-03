@@ -13,7 +13,7 @@ Static class that storage any data (obviously).
 ## Methods
 Storage.cs has private field of type [IStorageBehavior.cs](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.cs). Storage.cs is static fasade for this interface, that is why all method from this class does the same actions like IStorageBehavior.
 
-[Storage.Load()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.Load())<br>
+[Storage.Load()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Storage.Load())<br>
 [Storage.LoadAsync()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.LoadAsync())<br>
 [Storage.HasObject()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.HasObject())<br>
 [Storage.ClearKey()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IStorageBehavior.ClearKey())<br>
