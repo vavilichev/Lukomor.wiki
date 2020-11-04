@@ -1,4 +1,4 @@
-StorageBehaviorPlayerPrefs.SetCustom(string key, T value)
+## StorageBehaviorPlayerPrefs.SetCustom(string key, T value)
 
 This method saves the T value with key to [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html).
 
