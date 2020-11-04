@@ -1,4 +1,4 @@
-StorageBehaviorPlayerPrefs.GetFloat(string key, float defaultValue)
+## StorageBehaviorPlayerPrefs.GetFloat(string key, float defaultValue = 0f)
 
 Returns float.
 
