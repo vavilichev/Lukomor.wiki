@@ -1,4 +1,4 @@
-StorageBehaviorPlayerPrefs.ClearKey(string key)
+## StorageBehaviorPlayerPrefs.ClearKey(string key)
 
 This method removes value with key from [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html).
 
