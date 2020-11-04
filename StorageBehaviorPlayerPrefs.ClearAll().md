@@ -1,4 +1,4 @@
-StorageBehaviorPlayerPrefs.ClearAll()
+## StorageBehaviorPlayerPrefs.ClearAll()
 
 This method removes all values from [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html).
 
