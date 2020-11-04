@@ -1,4 +1,4 @@
-StorageBehaviorPlayerPrefs.SetFloat(string key, float value)
+## StorageBehaviorPlayerPrefs.SetFloat(string key, float value)
 
 This method saves the float value with key to [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html).
 
