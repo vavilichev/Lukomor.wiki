@@ -1,4 +1,4 @@
-StorageBehaviorPlayerPrefs.SetBool(string key, bool value)
+## StorageBehaviorPlayerPrefs.SetBool(string key, bool value)
 
 This method saves the int value with key to [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html).
 
