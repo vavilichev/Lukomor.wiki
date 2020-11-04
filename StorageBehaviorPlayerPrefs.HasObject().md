@@ -1,4 +1,4 @@
-StorageBehaviorPlayerPrefs.HasObject(string key)
+## StorageBehaviorPlayerPrefs.HasObject(string key)
 
 Returns bool.
 
