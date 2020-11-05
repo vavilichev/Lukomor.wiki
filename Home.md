@@ -1,4 +1,4 @@
-# Editing Unity Architecture Preset
+# Unity Architecture Preset
 This asset created for any Unity project. It's a basis. This code allow you to make effective and flexible architecture for your project. The system of scenes and it's repositories and interactors allows you to work with game data and save it effectively.
 
 
