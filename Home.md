@@ -3,4 +3,4 @@ This asset created for any Unity project. It's a basis. This code allow you to m
 
 
 ## Structure
-![](https://sun9-50.userapi.com/impg/Wrj3ITzlMzZOY7LrYlQeuefsleLICcjLVxzFcw/Cbm04ZYtakw.jpg?size=1051x856&quality=96&proxy=1&sign=1af3dc5aff11258ba3c09c6126ba111a&type=album)
+![](https://sun9-66.userapi.com/impg/hUgRkokXdPwqMJNDs4aqwtzDsbS8E4Etyu-Q1Q/DAMy5OBQg7g.jpg?size=1051x856&quality=96&proxy=1&sign=6738c328438c759cf7f179a34209e8ed&type=album)
