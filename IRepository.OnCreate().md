@@ -1,3 +1,0 @@
-## IRepository.OnCreate()
-
-This method called by **[RepositoriesBase](https://github.com/vavilichev/UnityCodeArchitecture/wiki/RepositoriesBase.cs)** class when it created all of scene repositories. It means that you can use [this.GetRepository\<T\>()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Repository.GetRepository()) method in this method, because all of [repositories](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.cs) are already created.
