@@ -8,7 +8,7 @@ Game.Run();
 ### Properties
 | Property name  | Description |
 | ------------- | ------------- |
-| [state](https://github.com/vavilichev/UnityCodeArchitecture/wiki/State)  | shows the status of game initializing process  |
+| [state](https://github.com/vavilichev/UnityCodeArchitecture/wiki/ArchitectureComponentState)  | shows the status of game initializing process  |
 | isInitialized | shows is the game initialized  |
 | [sceneManager](https://github.com/vavilichev/UnityCodeArchitecture/wiki/ISceneManager.cs)| scene manager controlling the game scenes  |
 | [gameSettings](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IGameSettings.cs)| settings of the whole game (sound, vibro, graphic etc.  |
