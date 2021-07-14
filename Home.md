@@ -3,4 +3,13 @@ This asset created for any Unity project. It's a basis. This code allow you to m
 
 
 ## Structure
-![](https://sun9-66.userapi.com/impg/hUgRkokXdPwqMJNDs4aqwtzDsbS8E4Etyu-Q1Q/DAMy5OBQg7g.jpg?size=1051x856&quality=96&proxy=1&sign=6738c328438c759cf7f179a34209e8ed&type=album)
+<p align="center">
+<img src="https://raw.githubusercontent.com/vavilichev/UnityGameArchitecturePreset/dev/Architecture.MainStructure.jpg">
+</p>
+<br>
+<br>
+
+## UI Structure
+<p align="center">
+<img src="https://raw.githubusercontent.com/vavilichev/UnityGameArchitecturePreset/dev/Architecture.UIStructure.jpg">
+</p>
