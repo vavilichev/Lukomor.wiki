@@ -11,6 +11,7 @@ Interface that controls all scenes and all repositories and interactors of that 
 | ------------- | ------------- |
 | sceneActual | current active [scene](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IScene.cs)  |
 | scenesConfigMap  | dictionary with all scene configs of the game. Contains pairs (sceneName, [sceneConfig](https://github.com/vavilichev/UnityCodeArchitecture/wiki/ISceneConfig.cs))  |
+| isLoading | boolean flag that shows you state of loading  |
 
 ### Methods
 [ISceneManager.LoadScene()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/ISceneManager.LoadScene())<br>
