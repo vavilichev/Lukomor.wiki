@@ -1,3 +1,0 @@
-## IInteractor.OnCreate()
-
-This method called by [InteractorsBase.cs](https://github.com/vavilichev/UnityCodeArchitecture/wiki/InteractorsBase.cs) class when it created all of scene [interactors](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IInteractor.cs). It means that you can use [Game.GetInteractor\<T\>()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Game.GetInteractor()) method in this method, because all of [interactors](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IInteractor.cs) are already created.
