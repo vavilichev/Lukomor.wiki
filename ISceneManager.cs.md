@@ -1,4 +1,4 @@
-Interface that controls all scenes and all repositories and interactors of that scenes. Create inherited class for your own project.
+Interface that controls all scenes and all repositories and interactors of that scenes.
 
 ### Events
 | Event Name | Description |
