@@ -1,3 +1,0 @@
-## protected virtual void Interactor.OnStart()
-
-This method is empty in [Interactor.cs](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Interactor.cs) and you can override it in your own interactors. This method called in the [Interactor.Start()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IInteractor.Start()) method. All of [interactors](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IInteractor.cs) and [repositories](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.cs) are available here and ofcourse they are already initialized.
