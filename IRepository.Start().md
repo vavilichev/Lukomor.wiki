@@ -1,3 +1,0 @@
-## IRepository.Start()
-
-This method called by [RepositoriesBase.cs](https://github.com/vavilichev/UnityCodeArchitecture/wiki/RepositoriesBase.cs) class after all of the [repositories](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.cs) and [interactors](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IInteractor.cs) created and initialized. You can use here any [repository](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IRepository.cs) or [interactor](https://github.com/vavilichev/UnityCodeArchitecture/wiki/IInteractor.cs) without worring about their state.
