@@ -24,5 +24,5 @@ Game.Run();
 [Game.GetRepository\<T\>()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Game.GetRepository())<br>
 [Game.GetRepositories\<T\>()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Game.GetRepositories())<br>
 [Game.SaveGame()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Game.SaveGame())<br>
-[Game.SaveGameAsync()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Game.SaveGameAsync())
-[Game.SaveGameWithRoutine()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Game.SaveGameWithRoutine())
+[Game.SaveGameAsync()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Game.SaveGameAsync())<br>
+[Game.SaveGameWithRoutine()](https://github.com/vavilichev/UnityCodeArchitecture/wiki/Game.SaveGameWithRoutine())<br>
